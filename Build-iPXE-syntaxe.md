@@ -67,3 +67,5 @@ Determines what kind of header should be added to the binary and how entrypoints
 * _make doc_ Same as make bin/doc
 * _make [platform]/doc_ Builds doxygen documentation
 * _make docview_ Tries to open doxygen documentation in browser
+
+Ref: https://ipxe.org/appnote/buildtargets
