@@ -53,6 +53,7 @@ Code Signing Key
 openssl req -newkey rsa -keyout codesign.key -out codesign.req
 openssl ca -config ca.cnf -extensions codesigning -in codesign.req -out codesign.crt
 openssl x509 -in codesign.crt -out codesign.pem -outform PEM
+cat codesign.pem rootCA.pem > codesign-full.pem
 ```
 You can now use this certificate to sign a binary that will then be trusted by iPXE. For example:
 ```
