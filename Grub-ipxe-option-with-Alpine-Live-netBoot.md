@@ -148,7 +148,11 @@ download from `https://boot.alpinelinux.org/alpine-ipxe/x86_64/`
 take a look at: `https://raw.githubusercontent.com/panticz/preseed/master/ipxe/scripts/grub/49_ipxe`
 
 ```
-menuentry "Network boot (iPXE)" {
-    linux16 ${SUBVOL}/ipxe.lkrn
+menuentry "Network Alpine (iPXE)" {
+    linux16 /boot/ipxe.lkrn
 }
+menuentry "Network Alpine (iPXE)" {
+    chainloader /boot/ipxe.efi + 1
+}
+
 ```
